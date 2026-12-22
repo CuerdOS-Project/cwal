@@ -9,7 +9,7 @@
 #   make test     -> run a quick smoke test against the bundled image
 
 CC      ?= cc
-CFLAGS  ?= -std=c11 -O2 -Wall -Wextra -Wpedantic -Wno-format-truncation -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE
+CFLAGS  ?= -std=c11 -Os -Wall -Wextra -Wpedantic -Wno-format-truncation -D_POSIX_C_SOURCE=200809L -D_DEFAULT_SOURCE
 LDFLAGS ?= -lm
 
 # Install path for the built-in templates. Override with
